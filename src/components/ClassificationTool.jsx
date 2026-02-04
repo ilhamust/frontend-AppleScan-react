@@ -20,7 +20,7 @@ const ClassificationTool = () => {
   const videoRef = useRef(null);
 
   // --- API CONFIG ---
-  const API_URL = 'http://localhost:8000';
+  const API_URL = 'https://applescan-backend-93062c4980b3.herokuapp.com';
 
   // --- LOGIC: CAMERA ACCESS ---
   const startCamera = async () => {
